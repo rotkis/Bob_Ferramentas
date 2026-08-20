@@ -24,3 +24,4 @@ Aline Rocha de Jesus   RA: 22.123.106-1 <br>
 Arthur Carvalho Rotkis RA: 22.123.116-0 <br>
 Bianca Silva Oliveira  RA: 22.123.113-7 <br>
 Felipe Brum Pereira    RA: 22.123.112-9
+
